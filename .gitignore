@@ -1,0 +1,37 @@
+# Unity
+/unity/Library/
+/unity/Logs/
+/unity/Temp/
+/unity/UserSettings/
+/unity/.utmp/
+/unity/Build/
+/unity/*.csproj
+/unity/*.sln
+/unity/*.slnx
+/unity/**/*.gen.csproj
+
+# Godot
+/godot/.godot/
+/godot/android/
+
+# Native build output
+/native/rust/target/
+/native/apple/build/
+/native/android/nwv-android/build/
+/native/android/nwv-android/.gradle/
+/native/android/nwv-android/local.properties
+/native/android/jni/build-*/
+/native/godot/build-*/
+/native/godot/godot-cpp/
+
+# Tool output
+/out/
+/build/
+/results/tmp/
+node_modules/
+*.log
+.DS_Store
+._*
+
+# Local tool locations
+/tools/paths.json

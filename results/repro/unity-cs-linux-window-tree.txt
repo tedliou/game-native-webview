@@ -1,0 +1,82 @@
+game pid 244265
+=== xdotool search --pid (all) ===
+37748737
+6291462
+37748750
+=== per window ===
+--- 0x2400001
+xwininfo: Window id: 0x2400001 "NwvLab.x86_64"
+  Width: 10
+  Height: 10
+  Visual Class: TrueColor
+  Class: InputOnly
+  Map State: IsUnMapped
+--- 0x240000e
+xwininfo: Window id: 0x240000e "NwvLab.x86_64"
+  Width: 1024
+  Height: 630
+  Visual Class: TrueColor
+  Class: InputOutput
+  Map State: IsViewable
+--- 0x600006
+xwininfo: Window id: 0x600006 "NwvLab"
+  Width: 1600
+  Height: 900
+  Visual Class: DirectColor
+  Class: InputOutput
+  Map State: IsViewable
+=== root tree (top levels) ===
+
+xwininfo: Window id: 0x529 (the root window) (has no name)
+
+  Root window id: 0x529 (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     33 children:
+     0x2600001 "WebKitWebProcess": ("WebKitWebProcess" "WebKitWebProcess")  10x10+10+10  +10+10
+     0x2400013 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x2400001 "NwvLab.x86_64": ("NwvLab.x86_64" "NwvLab.x86_64")  10x10+10+10  +10+10
+     0x40000a "gnome-shell": ("gnome-shell" "Gnome-shell")  1x1+-200+-200  +-200+-200
+        1 child:
+        0x40000b (has no name): ()  1x1+-1+-1  +-201+-201
+     0x401b04 (has no name): ()  1620x955+64+19  +64+19
+        1 child:
+        0x600006 "NwvLab": ("NwvLab.x86_64" "NwvLab.x86_64")  1600x900+10+45  +74+64
+           1 child:
+           0x240000e "NwvLab.x86_64": ("NwvLab.x86_64" "NwvLab.x86_64")  1024x630+288+135  +362+199
+              1 child:
+              0x240000f (has no name): ()  1x1+-1+-1  +361+198
+     0x2800001 "update-notifier": ("update-notifier" "Update-notifier")  10x10+10+10  +10+10
+     0x2000008 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x2000003 "@!0,0;BDHF": ("gjs" "Gjs")  1920x1080+0+0  +0+0
+        1 child:
+        0x2000004 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x2000001 "gjs": ("gjs" "Gjs")  10x10+10+10  +10+10
+     0x1c00001 "xdg-desktop-portal-gtk": ("xdg-desktop-portal-gtk" "Xdg-desktop-portal-gtk")  10x10+10+10  +10+10
+     0x40001a (has no name): ()  1x1+-1+-1  +-1+-1
+     0xe00002 (has no name): ("" "")  1x1+-100+-100  +-100+-100
+        1 child:
+        0xe00003 (has no name): ()  1x1+-1+-1  +-101+-101
+     0x1e00001 "evolution-alarm-notify": ("evolution-alarm-notify" "Evolution-alarm-notify")  10x10+10+10  +10+10
+     0x1a00003 "ibus-xim": ()  1x1+0+0  +0+0
+        1 child:
+        0x1a00004 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x1a00001 "ibus-x11": ("ibus-x11" "Ibus-x11")  10x10+10+10  +10+10
+     0x1800001 "ibus-extension-gtk3": ("ibus-extension-gtk3" "Ibus-extension-gtk3")  10x10+10+10  +10+10
+     0x1600002 (has no name): ()  10x10+0+0  +0+0
+     0xc00001 "gsd-power": ("gsd-power" "Gsd-power")  10x10+10+10  +10+10
+     0x1400001 "gsd-wacom": ("gsd-wacom" "Gsd-wacom")  10x10+10+10  +10+10
+     0x1000001 "gsd-media-keys": ("gsd-media-keys" "Gsd-media-keys")  10x10+10+10  +10+10
+     0x1200001 "gsd-keyboard": ("gsd-keyboard" "Gsd-keyboard")  10x10+10+10  +10+10
+     0x1600001 "gsd-xsettings": ("gsd-xsettings" "Gsd-xsettings")  10x10+10+10  +10+10
+     0xa00001 "gsd-color": ("gsd-color" "Gsd-color")  10x10+10+10  +10+10
+     0x400013 "gnome-shell": ()  10x10+-100+-100  +-100+-100
+     0x400011 (has no name): ()  1x1+-100+-100  +-100+-100
+     0x40000f (has no name): ()  1x1+-100+-100  +-100+-100
+     0x40000e (has no name): ()  1x1+-1+-1  +-1+-1
+     0x400008 (has no name): ()  1x1+-100+-100  +-100+-100
+     0x400007 (has no name): ()  1x1+-100+-100  +-100+-100
+     0x400006 "GNOME Shell": ()  1x1+-100+-100  +-100+-100
+     0x400001 "gnome-shell": ("gnome-shell" "Gnome-shell")  10x10+10+10  +10+10
+     0x200008 (has no name): ()  1x1+-100+-100  +-100+-100
+     0x400010 "mutter guard window": ()  1920x1080+0+0  +0+0
+

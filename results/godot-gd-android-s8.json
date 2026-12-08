@@ -1,0 +1,113 @@
+{
+  "build": "debug",
+  "device": "SM-G950F",
+  "engine": "godot 4.7.2-stable (official) (GDScript)",
+  "fileProbe": {
+    "navigation": "failed: unknown",
+    "page": null,
+    "url": "file://<local root>/nwv-test/file-probe.html"
+  },
+  "os": "Android 28.G950FXXUCDZE7",
+  "passed": 16,
+  "platform": "android",
+  "runtime": "Android WebView 138.0.7204.179",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 355,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 233,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 314,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 20,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 20,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 14,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 17,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 328,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 76,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 51,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 48,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 61,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 20,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16032,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

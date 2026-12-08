@@ -1,0 +1,9 @@
+loaded: ["[nwv] message height:288","[nwv] message hello:input"]
+input field at 1201,818
+ime shown: mInputShown=true
+after typing: ["[nwv] message height:288","[nwv] message hello:input","[nwv] message input:focus","[nwv] message input:h","[nwv] message input:he","[nwv] message input:hel","[nwv] message input:hell","[nwv] message input:hello"]
+back #1: alive=true ime=mInputShown=false log=[]
+back #2: alive=false log=["[nwv] back key"]
+link at 956,356
+page2: ["[nwv] message height:288","[nwv] message hello:input","[nwv] message hello:page2"]
+back on page2: alive=false log=["[nwv] back key"]

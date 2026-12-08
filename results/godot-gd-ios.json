@@ -1,0 +1,117 @@
+{
+  "build": "release",
+  "device": "x86_64",
+  "engine": "godot 4.7.2-stable (official) (GDScript)",
+  "fileProbe": {
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    },
+    "url": "file://<local root>/nwv-test/file-probe.html"
+  },
+  "os": "iOS 18.6.0",
+  "passed": 16,
+  "platform": "ios",
+  "runtime": "WKWebView iOS 18.6.0",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 973,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 1462,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 35,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 29,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 31,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 34,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 344,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 24,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 99,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 204,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 56,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 381,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 4,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 17370,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

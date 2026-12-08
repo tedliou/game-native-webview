@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><title>NWV File Probe</title></head>
+<body>
+<p>file:// 探測頁</p>
+<script>
+// Opened with a file:// URL by the conformance run (spec/conformance.md, "file:// probe").
+// The runner reads window.__probe with evaluate_js, so the result does not depend on the bridge.
+window.__probe = { protocol: location.protocol, bridge: typeof window.nativeBridge, fetch: "pending" };
+fetch("data.json")
+  .then(function (r) { return r.text(); })
+  .then(function () { window.__probe.fetch = "ok"; },
+        function (e) { window.__probe.fetch = "failed: " + e.name; });
+</script>
+</body>
+</html>

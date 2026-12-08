@@ -1,0 +1,105 @@
+{
+  "engine": "godot 4.8-rc2 (official) (GDScript)",
+  "passed": 16,
+  "platform": "android",
+  "runtime": "Android WebView 158.0.8127.92",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 515,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 239,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 67,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 17,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 322,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 28,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 128,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 97,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 78,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 102,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 30,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16079,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

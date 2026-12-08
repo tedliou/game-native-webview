@@ -1,0 +1,14 @@
+{
+  "engine": "unity 7000.0.0a23",
+  "platform": "windows",
+  "os": "Windows 11  (10.0.22621)",
+  "device": "",
+  "build": "release",
+  "runtime": "",
+  "fileProbe": { "url": "file:///C:/lab/nwv/unity/windows/NwvLab_Data/StreamingAssets/nwv-test/file-probe.html", "navigation": "", "page": "" },
+  "steps": [
+    { "id": "T01", "pass": false, "ms": 15828, "detail": "no ready" }
+  ],
+  "passed": 0,
+  "total": 15
+}

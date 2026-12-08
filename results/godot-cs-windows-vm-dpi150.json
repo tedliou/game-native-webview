@@ -1,0 +1,28 @@
+{
+  "engine": "godot 4.7.2-stable (official) (C#)",
+  "platform": "windows",
+  "os": "Windows 10.0.22621",
+  "device": "",
+  "build": "release",
+  "runtime": "WebView2 158.0.4370.61",
+  "fileProbe": { "url": "file://<local root>/nwv-test/file-probe.html", "navigation": "ok", "page": "\"{\\\"protocol\\\":\\\"file:\\\",\\\"bridge\\\":\\\"object\\\",\\\"fetch\\\":\\\"failed: TypeError\\\"}\"" },
+  "steps": [
+    { "id": "T01", "pass": true, "ms": 810, "detail": "" },
+    { "id": "T02", "pass": true, "ms": 902, "detail": "" },
+    { "id": "T03", "pass": true, "ms": 16, "detail": "" },
+    { "id": "T04", "pass": true, "ms": 0, "detail": "" },
+    { "id": "T05", "pass": true, "ms": 12, "detail": "" },
+    { "id": "T06", "pass": true, "ms": 32, "detail": "" },
+    { "id": "T07", "pass": true, "ms": 29, "detail": "" },
+    { "id": "T08", "pass": true, "ms": 80, "detail": "" },
+    { "id": "T09", "pass": true, "ms": 417, "detail": "" },
+    { "id": "T10", "pass": true, "ms": 33, "detail": "" },
+    { "id": "T11", "pass": true, "ms": 91, "detail": "" },
+    { "id": "T12", "pass": true, "ms": 125, "detail": "" },
+    { "id": "T13", "pass": true, "ms": 156, "detail": "" },
+    { "id": "T14", "pass": true, "ms": 248, "detail": "" },
+    { "id": "T15", "pass": true, "ms": 9, "detail": "" }
+  ],
+  "passed": 15,
+  "total": 15
+}

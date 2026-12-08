@@ -1,0 +1,37 @@
+[package]
+name = "nwv-core"
+version = "0.1.0"
+edition = "2024"
+description = "NativeWebView core for Windows and Linux (contract v1)"
+license = "MIT"
+
+[lib]
+name = "NativeWebView"
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39.1"
+windows = { version = "0.62", features = [
+  "Win32_Foundation", "Win32_System_Com", "Win32_UI_WindowsAndMessaging",
+  "Win32_UI_Shell", "Win32_System_LibraryLoader", "Win32_System_Threading",
+] }
+windows-core = "0.62"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.19"
+gdk = "0.19"
+gio = "0.22"
+glib = "0.22"
+javascriptcore = { package = "javascriptcore-rs", version = "2.1" }
+webkit2gtk = { version = "3.1.0", features = ["v2_40"] }
+
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = "s"
+codegen-units = 1
+strip = true

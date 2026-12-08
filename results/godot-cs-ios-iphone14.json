@@ -1,0 +1,105 @@
+{
+  "engine": "godot 4.7.2-stable (official) (C#)",
+  "platform": "ios",
+  "runtime": "WKWebView iOS 27.2.1",
+  "steps": [
+    {
+      "id": "T01",
+      "pass": true,
+      "ms": 30,
+      "detail": ""
+    },
+    {
+      "id": "T02",
+      "pass": true,
+      "ms": 94,
+      "detail": ""
+    },
+    {
+      "id": "T03",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T04",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T05",
+      "pass": true,
+      "ms": 16,
+      "detail": ""
+    },
+    {
+      "id": "T06",
+      "pass": true,
+      "ms": 16,
+      "detail": ""
+    },
+    {
+      "id": "T07",
+      "pass": true,
+      "ms": 16,
+      "detail": ""
+    },
+    {
+      "id": "T08",
+      "pass": true,
+      "ms": 18,
+      "detail": ""
+    },
+    {
+      "id": "T09",
+      "pass": true,
+      "ms": 332,
+      "detail": ""
+    },
+    {
+      "id": "T10",
+      "pass": true,
+      "ms": 16,
+      "detail": ""
+    },
+    {
+      "id": "T11",
+      "pass": true,
+      "ms": 33,
+      "detail": ""
+    },
+    {
+      "id": "T12",
+      "pass": true,
+      "ms": 33,
+      "detail": ""
+    },
+    {
+      "id": "T13",
+      "pass": true,
+      "ms": 16,
+      "detail": ""
+    },
+    {
+      "id": "T14",
+      "pass": true,
+      "ms": 83,
+      "detail": ""
+    },
+    {
+      "id": "T15",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16950,
+      "detail": ""
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

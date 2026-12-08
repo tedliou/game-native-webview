@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NWV Input Test</title>
+<style>
+  :root { color-scheme: light dark; }
+  html, body { height: 100%; }
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; box-sizing: border-box; background: #1f2937; color: #f9fafb;
+         display: flex; flex-direction: column; justify-content: space-between; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  input { font: inherit; padding: 8px; width: 100%; box-sizing: border-box; }
+</style>
+</head>
+<body>
+<div>
+<h1>輸入測試頁</h1>
+<p>視窗高度：<span id="vh"></span> px，<a href="page2.html">前往第二頁</a></p>
+</div>
+<!-- 輸入框放在網頁底部，用來看軟鍵盤會不會擋住它 -->
+<input id="name" placeholder="在這裡輸入">
+<script>
+  // 手動測試用（不在一致性測試裡）：Android 的返回鍵與軟鍵盤
+  var vh = document.getElementById("vh");
+  function report() {
+    vh.textContent = window.innerHeight;
+    window.nativeBridge.postMessage("height:" + window.innerHeight);
+  }
+  window.addEventListener("resize", report);
+  report();
+  var input = document.getElementById("name");
+  input.addEventListener("focus", function () { window.nativeBridge.postMessage("input:focus"); });
+  input.addEventListener("blur", function () { window.nativeBridge.postMessage("input:blur"); });
+  input.addEventListener("input", function () { window.nativeBridge.postMessage("input:" + input.value); });
+  window.nativeBridge.postMessage("hello:input");
+</script>
+</body>
+</html>

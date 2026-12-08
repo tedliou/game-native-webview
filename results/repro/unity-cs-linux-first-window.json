@@ -1,0 +1,29 @@
+{
+  "engine": "unity 7000.0.0a23",
+  "platform": "linux",
+  "os": "Linux 5.15 Ubuntu 22.04 64bit",
+  "device": "",
+  "build": "release",
+  "runtime": "",
+  "fileProbe": {
+    "url": "file://<local root>/nwv-test/file-probe.html",
+    "navigation": "",
+    "page": ""
+  },
+  "steps": [
+    {
+      "id": "T01",
+      "pass": false,
+      "ms": 356,
+      "detail": "error creation_failed: XReparentWindow into 0x2400001 failed (X error 8)"
+    },
+    {
+      "id": "T16",
+      "pass": false,
+      "ms": 47222,
+      "detail": "background 0.0% of screenshot"
+    }
+  ],
+  "passed": 0,
+  "total": 16
+}

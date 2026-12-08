@@ -1,0 +1,43 @@
+# Checks that do not need a game engine: no personal details in the tree,
+# and the Rust core for Windows and Linux still compiles.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Look for personal paths, IP addresses and e-mail
+        run: node tools/scan-private.mjs
+
+  rust:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: native/rust
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install WebKitGTK and GTK headers
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: native/rust
+      - name: Build the core
+        run: cargo build --release --locked

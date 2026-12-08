@@ -1,0 +1,8 @@
+{
+  "name": "dev.vervecode.nativewebview",
+  "displayName": "Native WebView",
+  "version": "0.1.0",
+  "unity": "7000.0",
+  "description": "System WebView overlay (WebView2, WKWebView, Android WebView, WebKitGTK) behind one C# interface.",
+  "license": "MIT"
+}

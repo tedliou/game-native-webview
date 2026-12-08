@@ -1,0 +1,19 @@
+// Unity builds this folder as a Gradle library module. libs/nwv-android.jar is the compiled Kotlin core
+// (native/android/nwv-android, copied by tools/sync.mjs) and jniLibs holds the C ABI shim.
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'dev.vervecode.nativewebview'
+    compileSdk 36
+    defaultConfig { minSdk 24 }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation files('libs/nwv-android.jar')
+    implementation 'androidx.webkit:webkit:1.18.0'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.2.10'
+}

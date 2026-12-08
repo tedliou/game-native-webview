@@ -1,0 +1,117 @@
+{
+  "engine": "unity 7000.0.0a23",
+  "platform": "android",
+  "os": "Android OS 15 / API-35 (BP1A.250505.005/221c166b5e)",
+  "device": "asus Zenfone 5Z",
+  "build": "release",
+  "runtime": "Android WebView 158.0.8127.92",
+  "fileProbe": {
+    "url": "file://<local root>/nwv-test/file-probe.html",
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    }
+  },
+  "steps": [
+    {
+      "id": "T01",
+      "pass": true,
+      "ms": 446,
+      "detail": ""
+    },
+    {
+      "id": "T02",
+      "pass": true,
+      "ms": 201,
+      "detail": ""
+    },
+    {
+      "id": "T03",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T04",
+      "pass": true,
+      "ms": 161,
+      "detail": ""
+    },
+    {
+      "id": "T05",
+      "pass": true,
+      "ms": 29,
+      "detail": ""
+    },
+    {
+      "id": "T06",
+      "pass": true,
+      "ms": 196,
+      "detail": ""
+    },
+    {
+      "id": "T07",
+      "pass": true,
+      "ms": 29,
+      "detail": ""
+    },
+    {
+      "id": "T08",
+      "pass": true,
+      "ms": 36,
+      "detail": ""
+    },
+    {
+      "id": "T09",
+      "pass": true,
+      "ms": 357,
+      "detail": ""
+    },
+    {
+      "id": "T10",
+      "pass": true,
+      "ms": 60,
+      "detail": ""
+    },
+    {
+      "id": "T11",
+      "pass": true,
+      "ms": 197,
+      "detail": ""
+    },
+    {
+      "id": "T12",
+      "pass": true,
+      "ms": 129,
+      "detail": ""
+    },
+    {
+      "id": "T13",
+      "pass": true,
+      "ms": 63,
+      "detail": ""
+    },
+    {
+      "id": "T14",
+      "pass": true,
+      "ms": 97,
+      "detail": ""
+    },
+    {
+      "id": "T15",
+      "pass": true,
+      "ms": 43,
+      "detail": ""
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16075,
+      "detail": ""
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

@@ -1,0 +1,23 @@
+{
+  "name": "game-native-webview",
+  "private": true,
+  "description": "System web view overlay for Unity and Godot on Windows, macOS, Linux, Android and iOS, with one C ABI and one conformance test.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync": "node tools/sync.mjs",
+    "build:windows": "node tools/build.mjs windows",
+    "build:android": "node tools/build.mjs android",
+    "build:linux": "node tools/build.mjs linux",
+    "build:linux-games": "node tools/build.mjs linux-games",
+    "build:macos": "node tools/build.mjs macos",
+    "build:ios": "node tools/build.mjs ios",
+    "test:windows": "node tools/test.mjs windows",
+    "test:android": "node tools/test.mjs android",
+    "test:linux": "node tools/test.mjs linux",
+    "test:macos": "node tools/test.mjs macos",
+    "test:ios": "node tools/test.mjs ios"
+  }
+}

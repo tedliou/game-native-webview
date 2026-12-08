@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NWV Test</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; overflow-wrap: anywhere; margin: 0; padding: 16px; background: #1f2937; color: #f9fafb; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  #log { font: 13px/1.4 ui-monospace, monospace; white-space: pre-wrap; background: #111827; padding: 8px; border-radius: 6px; max-height: 50vh; overflow: auto; }
+  button { font: inherit; padding: 6px 12px; margin: 4px 4px 4px 0; }
+  .ok { color: #4ade80; }
+</style>
+</head>
+<body>
+<h1>NativeWebView 一致性測試頁</h1>
+<p>origin：<span id="origin"></span>，裝置像素比：<span id="dpr"></span></p>
+<p><button id="send">送訊息給遊戲</button><a href="page2.html">前往第二頁</a></p>
+<div id="log"></div>
+<script>
+  var logEl = document.getElementById("log");
+  function log(text) { logEl.textContent += text + "\n"; }
+  document.getElementById("origin").textContent = location.origin;
+  document.getElementById("dpr").textContent = window.devicePixelRatio;
+
+  // 一致性測試用：收到 ping:<x> 回 pong:<x>
+  window.nativeBridge.addEventListener("message", function (e) {
+    log("收到遊戲訊息：" + e.data);
+    if (e.data.indexOf("ping:") === 0) {
+      window.nativeBridge.postMessage("pong:" + e.data.substring(5));
+    }
+  });
+  document.getElementById("send").addEventListener("click", function () {
+    window.nativeBridge.postMessage("button:clicked");
+  });
+
+  // 測試 fetch 本機檔案（相對路徑）
+  fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {
+    window.nativeBridge.postMessage("fetch:" + d.value);
+  }).catch(function (err) {
+    window.nativeBridge.postMessage("fetch-error:" + err);
+  });
+
+  window.nativeBridge.postMessage("hello:index");
+  log("頁面載入完成");
+</script>
+</body>
+</html>

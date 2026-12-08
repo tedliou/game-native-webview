@@ -1,0 +1,117 @@
+{
+  "build": "release",
+  "device": "",
+  "engine": "godot 4.7.2-stable (official) (GDScript)",
+  "fileProbe": {
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    },
+    "url": "file://<local root>/nwv-test/file-probe.html"
+  },
+  "os": "Linux 22.04",
+  "passed": 16,
+  "platform": "linux",
+  "runtime": "WebKitGTK 2.50.4",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 91,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 3515,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 13,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 6,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 5,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 6,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 5,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 314,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 15,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 38,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 48,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 18,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 29,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 1,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 21583,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

@@ -1,0 +1,117 @@
+{
+  "build": "release",
+  "device": "",
+  "engine": "godot 4.7.2-stable (official) (GDScript)",
+  "fileProbe": {
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    },
+    "url": "file://<local root>/nwv-test/file-probe.html"
+  },
+  "os": "Windows 10.0.26300",
+  "passed": 16,
+  "platform": "windows",
+  "runtime": "WebView2 158.0.4370.61",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 215,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 102,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 6,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 7,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 7,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 7,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 313,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 8,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 27,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 20,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 70,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 132,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 10,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16638,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

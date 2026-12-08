@@ -1,0 +1,23 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="NwvLab"
+run/main_scene="res://sample/main.tscn"
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.7", "C#")
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+
+[dotnet]
+project/assembly_name="NwvLab"
+
+[rendering]
+environment/defaults/default_clear_color=Color(0.36, 0.2, 0.55, 1)
+textures/vram_compression/import_etc2_astc=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/native_webview/plugin.cfg")

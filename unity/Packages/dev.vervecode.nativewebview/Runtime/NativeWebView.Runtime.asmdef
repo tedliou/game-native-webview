@@ -1,0 +1,7 @@
+{
+  "name": "NativeWebView.Runtime",
+  "rootNamespace": "NativeWebView",
+  "references": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

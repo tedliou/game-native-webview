@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: 9d4b2e6f8a1c3e5b7d9f1a3c5e7b9d03
+PluginImporter:
+  externalObjects: {}
+  serializedVersion: 3
+  iconMap: {}
+  executionOrder: {}
+  defineConstraints: []
+  isPreloaded: 0
+  isOverridable: 0
+  isExplicitlyReferenced: 0
+  validateReferences: 1
+  platformData:
+    Any:
+      enabled: 0
+      settings: {}
+    Editor:
+      enabled: 0
+      settings:
+        DefaultValueInitialized: true
+    iOS:
+      enabled: 1
+      settings:
+        AddToEmbeddedBinaries: false
+    iPhone:
+      enabled: 1
+      settings:
+        AddToEmbeddedBinaries: false
+  userData:
+  assetBundleName:
+  assetBundleVariant:

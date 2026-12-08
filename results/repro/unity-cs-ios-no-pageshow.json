@@ -1,0 +1,117 @@
+{
+  "engine": "unity 7000.0.0a23",
+  "platform": "ios",
+  "os": "iOS 27.2",
+  "device": "iPhone19,2",
+  "build": "debug",
+  "runtime": "WKWebView iOS 27.2.0",
+  "fileProbe": {
+    "url": "file://<local root>/nwv-test/file-probe.html",
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    }
+  },
+  "steps": [
+    {
+      "id": "T01",
+      "pass": true,
+      "ms": 330,
+      "detail": ""
+    },
+    {
+      "id": "T02",
+      "pass": true,
+      "ms": 1276,
+      "detail": ""
+    },
+    {
+      "id": "T03",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T04",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T05",
+      "pass": true,
+      "ms": 37,
+      "detail": ""
+    },
+    {
+      "id": "T06",
+      "pass": true,
+      "ms": 12,
+      "detail": ""
+    },
+    {
+      "id": "T07",
+      "pass": true,
+      "ms": 1014,
+      "detail": ""
+    },
+    {
+      "id": "T08",
+      "pass": true,
+      "ms": 41,
+      "detail": ""
+    },
+    {
+      "id": "T09",
+      "pass": true,
+      "ms": 340,
+      "detail": ""
+    },
+    {
+      "id": "T10",
+      "pass": true,
+      "ms": 11,
+      "detail": ""
+    },
+    {
+      "id": "T11",
+      "pass": true,
+      "ms": 41,
+      "detail": ""
+    },
+    {
+      "id": "T12",
+      "pass": false,
+      "ms": 10012,
+      "detail": "no 'hello:index', got [fetch:local-ok, pong:42, hello:page2]"
+    },
+    {
+      "id": "T13",
+      "pass": true,
+      "ms": 33,
+      "detail": ""
+    },
+    {
+      "id": "T14",
+      "pass": true,
+      "ms": 950,
+      "detail": ""
+    },
+    {
+      "id": "T15",
+      "pass": true,
+      "ms": 2,
+      "detail": ""
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16191,
+      "detail": ""
+    }
+  ],
+  "passed": 15,
+  "total": 16
+}

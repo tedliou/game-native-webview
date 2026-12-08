@@ -1,0 +1,14 @@
+{
+  "unity": "C:/Program Files/Unity/Hub/Editor/7000.0.0a23/Editor/Unity.exe",
+  "unityAndroidPlayer": "C:/Program Files/Unity/Hub/Editor/7000.0.0a23/Editor/Data/PlaybackEngines/AndroidPlayer",
+  "gradleLauncherJar": "gradle-launcher-9.3.1.jar",
+  "godot": "C:/Godot/Godot_v4.7.2-stable_mono_win64_console.exe",
+  "vcvars64": "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Auxiliary/Build/vcvars64.bat",
+  "cmake": "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+  "adb": "adb",
+  "appleTeamId": "",
+  "iosDeviceBundleIds": {
+    "unity": "",
+    "godot": ""
+  }
+}

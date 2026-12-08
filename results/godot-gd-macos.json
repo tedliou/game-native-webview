@@ -1,0 +1,117 @@
+{
+  "build": "release",
+  "device": "",
+  "engine": "godot 4.7.2-stable (official) (GDScript)",
+  "fileProbe": {
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    },
+    "url": "file://<local root>/nwv-test/file-probe.html"
+  },
+  "os": "macOS 27.2.1",
+  "passed": 16,
+  "platform": "macos",
+  "runtime": "WKWebView macOS 27.2.1",
+  "steps": [
+    {
+      "detail": "",
+      "id": "T01",
+      "ms": 66,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T02",
+      "ms": 368,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T03",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T04",
+      "ms": 0,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T05",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T06",
+      "ms": 17,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T07",
+      "ms": 16,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T08",
+      "ms": 17,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T09",
+      "ms": 334,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T10",
+      "ms": 23,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T11",
+      "ms": 78,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T12",
+      "ms": 185,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T13",
+      "ms": 49,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T14",
+      "ms": 133,
+      "pass": true
+    },
+    {
+      "detail": "",
+      "id": "T15",
+      "ms": 1,
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16476,
+      "detail": ""
+    }
+  ],
+  "total": 16
+}

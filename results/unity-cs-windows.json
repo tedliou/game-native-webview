@@ -1,0 +1,117 @@
+{
+  "engine": "unity 7000.0.0a23",
+  "platform": "windows",
+  "os": "Windows 11  (10.0.26300)",
+  "device": "",
+  "build": "release",
+  "runtime": "WebView2 158.0.4370.61",
+  "fileProbe": {
+    "url": "file://<local root>/nwv-test/file-probe.html",
+    "navigation": "ok",
+    "page": {
+      "protocol": "file:",
+      "bridge": "object",
+      "fetch": "failed: TypeError"
+    }
+  },
+  "steps": [
+    {
+      "id": "T01",
+      "pass": true,
+      "ms": 487,
+      "detail": ""
+    },
+    {
+      "id": "T02",
+      "pass": true,
+      "ms": 55,
+      "detail": ""
+    },
+    {
+      "id": "T03",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T04",
+      "pass": true,
+      "ms": 0,
+      "detail": ""
+    },
+    {
+      "id": "T05",
+      "pass": true,
+      "ms": 5,
+      "detail": ""
+    },
+    {
+      "id": "T06",
+      "pass": true,
+      "ms": 6,
+      "detail": ""
+    },
+    {
+      "id": "T07",
+      "pass": true,
+      "ms": 6,
+      "detail": ""
+    },
+    {
+      "id": "T08",
+      "pass": true,
+      "ms": 9,
+      "detail": ""
+    },
+    {
+      "id": "T09",
+      "pass": true,
+      "ms": 310,
+      "detail": ""
+    },
+    {
+      "id": "T10",
+      "pass": true,
+      "ms": 7,
+      "detail": ""
+    },
+    {
+      "id": "T11",
+      "pass": true,
+      "ms": 26,
+      "detail": ""
+    },
+    {
+      "id": "T12",
+      "pass": true,
+      "ms": 27,
+      "detail": ""
+    },
+    {
+      "id": "T13",
+      "pass": true,
+      "ms": 69,
+      "detail": ""
+    },
+    {
+      "id": "T14",
+      "pass": true,
+      "ms": 111,
+      "detail": ""
+    },
+    {
+      "id": "T15",
+      "pass": true,
+      "ms": 9,
+      "detail": ""
+    },
+    {
+      "id": "T16",
+      "pass": true,
+      "ms": 16963,
+      "detail": ""
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}
