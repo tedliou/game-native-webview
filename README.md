@@ -1,5 +1,7 @@
 # game-native-webview
 
+正體中文 | [English](README.en.md)
+
 在 Unity 與 Godot 遊戲裡，用作業系統內建的 webview 開一個網頁框，疊在遊戲畫面上。五個平台共用一組 C 函式與一份一致性測試，遊戲腳本在兩個引擎用同一個 C# 介面（Godot 另有 GDScript）。
 
 | 平台 | 系統 webview | 核心的語言 |
@@ -11,6 +13,16 @@
 | Linux（X11） | WebKitGTK 4.1 | Rust |
 
 網頁框是原生視窗，蓋在遊戲畫面的上方，不會被畫進遊戲的貼圖裡，所以沒辦法放進 3D 場景或套用遊戲的後製效果。
+
+## 設計說明
+
+每個平台怎麼借用系統 webview、遇到哪些問題，寫在 VerveCode 的系列文章：
+
+- [跨平台原生 WebView 設計](https://vervecode.dev/gamedev/native-webview/)（總覽）
+- [Windows 原生 WebView 設計](https://vervecode.dev/gamedev/native-webview-windows/)
+- [Android 原生 WebView 設計](https://vervecode.dev/gamedev/native-webview-android/)
+- [macOS 與 iOS 原生 WebView 設計](https://vervecode.dev/gamedev/native-webview-macos-ios/)
+- [Linux 原生 WebView 設計](https://vervecode.dev/gamedev/native-webview-linux/)
 
 ## 架構
 
