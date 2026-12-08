@@ -14,7 +14,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const paths = join(root, "tools/paths.json");
 const extra = existsSync(paths) ? JSON.parse(readFileSync(paths, "utf8")).privateTerms ?? [] : [];
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-const terms = [...new Set([userInfo().username, basename(homedir()), ...extra])].filter((t) => t.length >= 3);
+// CI runners use shared account names such as "runner", which are ordinary words in this code.
+const ciAccounts = new Set(["runner", "runneradmin", "builder"]);
+const terms = [...new Set([userInfo().username, basename(homedir()), ...extra])]
+  .filter((t) => t.length >= 3 && !ciAccounts.has(t.toLowerCase()));
 // This checkout and the Cargo home, in both slash styles: build tools like to embed them.
 const cargoHome = process.env.CARGO_HOME ?? join(homedir(), ".cargo");
 const localPaths = [...new Set([root, cargoHome].flatMap((p) => [p.replaceAll("\\", "/"), p.replaceAll("/", "\\")]))];
