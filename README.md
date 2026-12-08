@@ -101,8 +101,8 @@ node tools/test.mjs windows --engine godot --device 4.8rc2              # 只測
 
 ## 已知的限制
 
-- Linux 只支援 X11（Wayland 下要用 XWayland）。Godot 會把 webview 子視窗的大小誤當成自己的視窗大小，Linux 核心在每次 `set_frame` 後補送一次遊戲視窗的真實大小。細節見 Issue 001（建立 repo 後補上連結）。
-- Godot 4.8 RC2 的官方 iOS 樣板建置不出能在模擬器執行的 app，和這個擴充無關。細節見 Issue 002（建立 repo 後補上連結）。
+- Linux 只支援 X11（Wayland 下要用 XWayland）。Godot 會把 webview 子視窗的大小誤當成自己的視窗大小，Linux 核心在每次 `set_frame` 後補送一次遊戲視窗的真實大小。細節見 [#2](https://github.com/tedliou/game-native-webview/issues/2)。
+- Godot 4.8 RC2 的官方 iOS 樣板建置不出能在模擬器執行的 app，和這個擴充無關。細節見 [#3](https://github.com/tedliou/game-native-webview/issues/3)。
 - Unity 7000.0.0a23 不再支援內建渲染管線，專案沒有指定 URP 這類 Render Pipeline Asset 時，遊戲畫面是黑的，和 webview 無關。範例專案在建置前會自動設定 URP。
 - iPhone 實機用 `--uninstall` 移除同一個開發者的所有 app 後，iOS 會取消對這個開發者的信任。下一輪測試前，要先在 iPhone 的「設定 > 一般 > VPN 與裝置管理」重新信任。
 
